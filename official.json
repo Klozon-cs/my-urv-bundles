@@ -1,7 +1,7 @@
 {
     "created_at": "2026-07-25T03:18:29",
     "description": "my bundle",
-    "download_url": "https://gitlab.com/revanced/revanced-patches/-/releases/v4.16.0/downloads/patches-4.16.0.rvp"
+    "download_url": "https://github.com/anddea/revanced-patches/releases/download/v4.2.0-dev.8/patches-4.2.0-dev.8.mpp"
     "signature_download_url": "N/A",
     "version": "v4"
 }   
