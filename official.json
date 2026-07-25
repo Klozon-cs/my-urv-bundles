@@ -1,7 +1,6 @@
 {
-  "version": "v4.0.0",
   "created_at": "1970-01-01T00:00:00.000Z",
-  "description": "Release notes markdown here...",
-  "download_url": "https://github.com/revanced/revanced-patches/releases/download/v4.0.0/patches-4.0.0.rvp",
+"version": "v4.16.0",
+  "download_url": "https://gitlab.com/revanced/revanced-patches/-/releases/v4.16.0/downloads/patches-4.16.0.rvp"
   "signature_download_url": "https://github.com/revanced/revanced-patches/releases/download/v4.0.0/patches-4.0.0.rvp.asc"
 }
